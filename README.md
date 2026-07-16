@@ -179,10 +179,9 @@ Notebook tạo 2 loại biểu đồ:
 
 ---
 
-## Tài liệu tham khảo
-
-- **Dataset**: [Georgia Tech EEG-IO Dataset](https://www.kaggle.com/datasets/)
-- **MNE-Python**: [mne.tools](https://mne.tools/stable/index.html)
+## Dataset
+[Georgia Tech EEG-IO Dataset](https://www.kaggle.com/datasets/)
+[mne.tools](https://mne.tools/stable/index.html)
 - **Welch PSD**: Welch, P.D. (1967). *The use of Fast Fourier Transform for the estimation of power spectra.*
 - **EOG Artifacts in EEG**: Croft & Barry (2000). *Removal of ocular artifact from the EEG.*
 
